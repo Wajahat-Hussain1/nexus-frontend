@@ -9,7 +9,7 @@ export default function Hero({ cardRef }) {
         <p className="hero-eyebrow">Modular Compute Systems</p>
         <h1 className="hero-title">THE NEXUS</h1>
         <p className="hero-sub">
-          One chassis. Infinite configurations. Precision-engineered infrastructure for teams that build at the edge of what hardware allows.
+          Updated automatically by Jenkins CI/CD. One chassis. Infinite configurations. Precision-engineered infrastructure for teams that build at the edge of what hardware allows.
         </p>
       </div>
       <div className="hero-scroll-hint">Scroll to descend</div>
